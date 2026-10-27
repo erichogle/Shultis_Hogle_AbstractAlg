@@ -4,6 +4,41 @@
   <title>Operations</title><!--Chapter 1-->
 
   <p>
-     See elsewhere for now. More is coming soon, I promise!
+     <p>
+              The learning outcomes for this chapter are to...
+              <ul>
+                  <li>
+                      <p>
+                          ...state the definition of an operation.
+                      </p>
+                  </li>
+
+                  <li>
+                      <p>
+                          ...give several examples of operations.
+                      </p>
+                  </li>
+
+                  <li>
+                      <p>
+                          ...know some basic properties of operations and the consequences
+                          of those operations.
+                      </p>
+                  </li>
+              </ul>
+
+              Let's start with a definition of an operation.
+          </p>
+
+          <definition xml:id="defn-binop">
+              <statement>
+                  <p>
+                      A <alert>(binary) operation</alert> on a set <m>A</m> is a function
+                      <m>\phi:A\times A\to A</m>.
+                  </p>
+              </statement>
+          </definition>
+      Note that we usually use infix notation for operations. As an example, we write the sum and product of <m>28</m> and <m>17</m> as <m>28+17</m> and <m>28\cdot 17</m> respectively, instead of as <m>+((28,17))</m> or <m>\cdot((28,17))</m>. If nothing else, we do the for former because the latter looks awkward, and who can remember to use four parentheses!? Moreover, for a multiplicative operation, we sometimes even remove the <m>\cdot</m> and simply write <m>ab</m> for the product of <m>a</m> and <m>b</m>.
       </p>
+
 </chapter>
